@@ -56,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/starckcy/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/starckcy/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/starckcy/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/starckcy/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/starckcy/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/starckcy/leetcode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/starckcy/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -77,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/starckcy/leetcode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/starckcy/leetcode/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/starckcy/leetcode/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/starckcy/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/starckcy/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -118,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/starckcy/leetcode/tree/main/0067-add-binary/) | Easy |
 | [0844-backspace-string-compare](https://github.com/starckcy/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/starckcy/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/starckcy/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/starckcy/leetcode/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3360-stone-removal-game](https://github.com/starckcy/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/starckcy/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
