@@ -91,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/starckcy/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0441-arranging-coins](https://github.com/starckcy/leetcode/tree/main/0441-arranging-coins/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/starckcy/leetcode/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/starckcy/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Sorting
@@ -112,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0224-basic-calculator](https://github.com/starckcy/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/starckcy/leetcode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0264-ugly-number-ii](https://github.com/starckcy/leetcode/tree/main/0264-ugly-number-ii/) | Medium |
+| [0441-arranging-coins](https://github.com/starckcy/leetcode/tree/main/0441-arranging-coins/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/starckcy/leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/starckcy/leetcode/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/starckcy/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
