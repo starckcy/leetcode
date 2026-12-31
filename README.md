@@ -385,6 +385,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0183-customers-who-never-order](https://github.com/starckcy/leetcode/tree/main/0183-customers-who-never-order/) | Easy |
 | [0197-rising-temperature](https://github.com/starckcy/leetcode/tree/main/0197-rising-temperature/) | Easy |
 | [0595-big-countries](https://github.com/starckcy/leetcode/tree/main/0595-big-countries/) | Easy |
+| [0607-sales-person](https://github.com/starckcy/leetcode/tree/main/0607-sales-person/) | Easy |
 | [0620-not-boring-movies](https://github.com/starckcy/leetcode/tree/main/0620-not-boring-movies/) | Easy |
 | [1148-article-views-i](https://github.com/starckcy/leetcode/tree/main/1148-article-views-i/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/starckcy/leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
