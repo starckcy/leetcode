@@ -332,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/starckcy/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/starckcy/leetcode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/starckcy/leetcode/tree/main/0841-keys-and-rooms/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/starckcy/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
