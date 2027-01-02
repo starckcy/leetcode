@@ -1,17 +1,20 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        unordered_set<int> set;
-        priority_queue<int> pq;
-        for(int i : s){
-            if(isdigit(i)) set.insert(i - '0');
+        int largest=-1, second=-1;
+        for(char c : s){
+            if(isdigit(c)){
+                int x = c - '0';
+
+                if (x > largest) {
+                    second = largest;
+                    largest = x;
+                }
+                else if (x < largest && x > second) {
+                    second = x;
+                }
+            }
         }
-        for(int i : set){
-            pq.push(i);
-        }
-        if(pq.size() < 2) return -1;
-        pq.pop();
-        return pq.top();
-        
+        return second;
     }
 };
